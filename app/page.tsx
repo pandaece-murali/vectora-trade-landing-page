@@ -235,10 +235,10 @@ export default function Home() {
         <a className="brand" href="#top" aria-label="VectoraTrade Trading Academy home">
           <Image
             className="brand-logo"
-            src="/vectoratrade-logo-header.png"
+            src="/vectoratrade-banner.png"
             alt="VectoraTrade AI Trading Algorithm"
-            width={1036}
-            height={500}
+            width={1931}
+            height={814}
             sizes="(max-width: 650px) 140px, (max-width: 900px) 180px, 220px"
             loading="eager"
           />
@@ -518,10 +518,10 @@ export default function Home() {
         <a className="brand footer-brand" href="#top" aria-label="VectoraTrade Trading Academy home">
           <Image
             className="brand-logo"
-            src="/vectoratrade-logo-header.png"
+            src="/vectoratrade-banner.png"
             alt="VectoraTrade AI Trading Algorithm"
-            width={1036}
-            height={500}
+            width={1931}
+            height={814}
             sizes="180px"
           />
         </a>

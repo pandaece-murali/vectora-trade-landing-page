@@ -5,8 +5,8 @@ export async function POST(request: Request) {
   const name = String(form.get("name") ?? "").trim();
   const email = String(form.get("email") ?? "").trim();
   const phoneInput = String(form.get("phone") ?? "").trim();
-  // Remove display formatting without adding a country code.
-  const phone = phoneInput.replace(/\D/g, "");
+  // Strip formatting without adding a country code, then send the clean number.
+  const formattedPhone = phoneInput.replace(/\D/g, "").trim();
   const city = String(form.get("city") ?? "").trim();
   const experience = String(form.get("experience") ?? "").trim();
   const experienceLabels: Record<string, string> = {
@@ -16,7 +16,7 @@ export async function POST(request: Request) {
     "over-three-years": "3+ years",
   };
 
-  if (!name || !email || !phone || !city || !experience) {
+  if (!name || !email || !formattedPhone || !city || !experience) {
     return NextResponse.json({ error: "Please complete all fields." }, { status: 400 });
   }
 
@@ -27,6 +27,18 @@ export async function POST(request: Request) {
   }
 
   const [firstName, ...lastNameParts] = name.split(/\s+/);
+  const payload = {
+    locationId,
+    firstName,
+    lastName: lastNameParts.join(" "),
+    name,
+    email,
+    phone: formattedPhone,
+    city,
+    source: "VectoraTrade Trading Academy Webinar",
+    tags: ["webinar-registration"],
+    customFields: [{ key: "experience", fieldValue: experienceLabels[experience] ?? experience }],
+  };
   const response = await fetch("https://services.leadconnectorhq.com/contacts/upsert", {
     method: "POST",
     headers: {
@@ -35,18 +47,7 @@ export async function POST(request: Request) {
       "Content-Type": "application/json",
       Accept: "application/json",
     },
-    body: JSON.stringify({
-      locationId,
-      firstName,
-      lastName: lastNameParts.join(" "),
-      name,
-      email,
-      phone,
-      city,
-      source: "VectoraTrade Trading Academy Webinar",
-      tags: ["webinar-registration"],
-      customFields: [{ key: "experience", fieldValue: experienceLabels[experience] ?? experience }],
-    }),
+    body: JSON.stringify(payload),
     cache: "no-store",
   });
 

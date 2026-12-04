@@ -536,7 +536,7 @@ export default function Home() {
             <strong>Your Algo Trading journey starts here.</strong>
             <p>Join our beginner-friendly live webinar — it’s free.</p>
           </div>
-          <a className="button button-gold" href="#registration-form">Join the free webinar <span aria-hidden="true">→</span></a>
+          <a className="button button-gold" href="#registration-form"><span className="footer-promo-label">Join the free webinar</span><span className="footer-promo-arrow" aria-hidden="true">→</span></a>
         </div>
         <div className="footer-policies">
           <section className="footer-policy" id="disclaimer" aria-labelledby="disclaimer-title">

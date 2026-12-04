@@ -5,8 +5,8 @@ export async function POST(request: Request) {
   const name = String(form.get("name") ?? "").trim();
   const email = String(form.get("email") ?? "").trim();
   const phoneInput = String(form.get("phone") ?? "").trim();
-  const phoneDigits = phoneInput.replace(/\D/g, "");
-  const phone = phoneInput.startsWith("+") ? `+${phoneDigits}` : phoneInput;
+  // Remove display formatting without adding a country code.
+  const phone = phoneInput.replace(/\D/g, "");
   const city = String(form.get("city") ?? "").trim();
   const experience = String(form.get("experience") ?? "").trim();
   const experienceLabels: Record<string, string> = {

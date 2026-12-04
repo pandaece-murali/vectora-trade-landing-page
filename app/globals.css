@@ -283,10 +283,12 @@ footer{background:#031417;color:#f5f7f5}
 .footer-promo-copy{flex:1}
 .footer-promo-copy strong{display:block;color:#061a1e;font:700 18px/1.35 Manrope}
 .footer-promo-copy p{margin:4px 0 0;color:#526664;font-size:12px;line-height:1.55}
-.footer-promo .button{flex:none;min-width:255px;min-height:52px;padding:15px 23px;border-radius:999px;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.footer-promo .button{flex:none;min-width:255px;min-height:52px;padding:15px 23px;border-radius:999px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;gap:12px}
+.footer-promo .footer-promo-label{flex:1;min-width:0;text-align:center}
+.footer-promo .footer-promo-arrow{flex:none;margin:0;font-size:24px;font-weight:800;line-height:1}
 body{padding-bottom:120px}
 @media(max-width:650px){.registration-heading{margin-bottom:30px}.registration-details,.registration-form{padding:22px}.registration-form h3{font-size:22px}}
-@media(max-width:650px){.footer-promo{align-items:stretch;flex-direction:column;gap:8px;padding:11px 18px 12px}.footer-promo-copy strong{font-size:15px}.footer-promo-copy p{font-size:11px;line-height:1.35;margin-top:3px}.footer-promo .button{width:100%;min-height:42px;padding:11px 16px;font-size:12px}body{padding-bottom:132px}}
+@media(max-width:650px){.footer-promo{align-items:stretch;flex-direction:column;gap:8px;padding:11px 18px 12px}.footer-promo-copy strong{font-size:15px}.footer-promo-copy p{font-size:11px;line-height:1.35;margin-top:3px}.footer-promo .button{width:100%;min-height:42px;padding:11px 16px;font-size:12px}.footer-promo .footer-promo-arrow{font-size:22px}body{padding-bottom:132px}}
 .brand-logo{display:block;width:170px;height:58px;max-height:none;padding:0;border-radius:6px;background:#061221;object-fit:fill;object-position:center;box-shadow:0 2px 8px rgba(0,0,0,.14)}
 .nav-wrap{height:auto;min-height:110px}
 .footer-brand .brand-logo{width:170px;height:58px}
@@ -323,9 +325,9 @@ body{padding-bottom:120px}
 .registration-details .registration-detail-free>strong{color:var(--gold);font-size:16px}
 .registration-details .seat-note{display:flex;align-items:flex-start;gap:10px;margin:14px 0 0;padding:12px 13px;border:1px solid rgba(255,210,31,.18);border-radius:10px;background:rgba(255,210,31,.06);color:#e2e9e7;font-size:11px;line-height:1.55}
 .registration-details .seat-note>span{flex:0 0 auto;color:var(--gold);font-weight:800}
-.registration-details-visual{position:relative;flex:1;min-height:180px;max-height:300px;margin-top:16px;overflow:hidden;border:1px solid rgba(255,210,31,.28);border-radius:12px;background:#061a1e}
+.registration-details-visual{position:relative;flex:0 0 340px;height:340px;min-height:340px;margin-top:16px;overflow:hidden;border:1px solid rgba(255,210,31,.28);border-radius:12px;background:#061a1e}
 .registration-details-visual:after{position:absolute;inset:30% 0 0;background:linear-gradient(180deg,transparent,rgba(3,20,23,.9));content:""}
-.registration-details-visual img{object-fit:cover;object-position:center 28%}
+.registration-details-visual img{object-fit:cover;object-position:center top}
 .registration-details-visual-caption{position:absolute;right:14px;bottom:13px;left:14px;z-index:1}
 .registration-details-visual-caption span{display:block;margin-bottom:5px;color:var(--gold);font:800 9px Manrope;letter-spacing:.14em}
 .registration-details-visual-caption strong{color:#fff;font:700 15px Manrope}
@@ -335,7 +337,7 @@ body{padding-bottom:120px}
 .audience-section .benefit-grid>.audience-card:nth-child(5){grid-column:4/span 2}
 @media(max-width:900px){.audience-section .benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.audience-section .benefit-grid>.audience-card{grid-column:auto}.audience-section .benefit-grid>.audience-card:last-child{grid-column:1/-1;width:calc(50% - 7.5px);justify-self:center}}
 @media(max-width:900px){.nav-wrap{min-height:82px}.brand-logo{width:150px;height:52px}}
-@media(max-width:650px){.nav-wrap{min-height:72px}.brand-logo{width:120px;height:42px}.registration-details{padding:22px}.registration-details-visual{min-height:180px}.audience-section .benefit-grid{grid-template-columns:1fr}.audience-section .benefit-grid>.audience-card:last-child{width:auto}}
+@media(max-width:650px){.nav-wrap{min-height:72px}.brand-logo{width:120px;height:42px}.registration-details{padding:22px}.registration-details-visual{flex-basis:300px;height:300px;min-height:300px}.audience-section .benefit-grid{grid-template-columns:1fr}.audience-section .benefit-grid>.audience-card:last-child{width:auto}}
 .programs .course-list{grid-template-columns:repeat(6,minmax(0,1fr))}
 .programs .course-list>.course:nth-child(-n+3){grid-column:span 2}
 .programs .course-list>.course:nth-child(4){grid-column:2/span 2}
@@ -385,17 +387,17 @@ body{padding-bottom:120px}
   .registration-layout{width:100%}
   .registration-details,.registration-form{border-radius:14px}
   .registration-detail-grid{gap:8px}
-  .registration-details-visual{min-height:160px}
-  .footer-promo{height:auto;min-height:74px;flex-direction:row;align-items:center;gap:10px;padding:9px 12px}
-  .footer-promo-copy strong{font-size:13px;line-height:1.25}
-  .footer-promo-copy p{display:none}
-  .footer-promo .button{width:auto;min-width:155px;max-width:160px;min-height:42px;padding:10px 12px;font-size:10px;white-space:nowrap}
-  body{padding-bottom:92px}
+  .registration-details-visual{flex-basis:300px;height:300px;min-height:300px}
+  body{padding-bottom:132px}
   footer{padding-left:16px;padding-right:16px}
   .footer-right{flex-wrap:wrap;row-gap:8px}
   .footer-disclaimer{font-size:9px}
 }
 @media(max-width:360px){
+  .footer-promo{align-items:stretch;flex-direction:column;gap:6px;padding:8px 12px}
+  .footer-promo-copy{display:none}
+  .footer-promo .button{width:100%;min-width:0;max-width:none;min-height:40px;padding:8px 10px;font-size:8px;letter-spacing:.03em;gap:4px}
+  .footer-promo .footer-promo-label{white-space:nowrap}
   .nav-wrap{height:auto;min-height:72px;padding-left:12px;padding-right:12px}
   .brand-logo{width:108px;height:38px}
   .nav-cta{font-size:10px}
@@ -403,8 +405,7 @@ body{padding-bottom:120px}
   .hero-art{height:360px;min-height:360px}
   .hero-video{height:290px}
   .program-heading h2,.academy-section .learning-copy h2,.media-section .program-heading h2,.registration-heading h2{font-size:32px}
-  .footer-promo-copy strong{font-size:12px}
-  .footer-promo .button{min-width:145px;font-size:9px}
+  .footer-promo .footer-promo-arrow{font-size:18px}
 }
 
 .footer-policies{
@@ -784,3 +785,18 @@ body{padding-bottom:120px}
   }
 }
 
+
+/* Dark neon navigation */
+.nav-wrap{background:linear-gradient(100deg,#06131f 0%,#08272a 52%,#06131f 100%);border:1px solid rgba(0,242,210,.34);border-top:0;border-radius:0 0 16px 16px;box-shadow:0 10px 30px rgba(0,225,202,.14),inset 0 -1px 0 rgba(0,242,210,.25)}
+.nav-wrap nav{color:#c5d8d5}
+.nav-wrap nav a:hover{color:#57ffe5;text-shadow:0 0 12px rgba(0,242,210,.65)}
+.nav-cta{border:1px solid rgba(0,242,210,.7);border-radius:999px;color:#eafffc;background:rgba(0,242,210,.08);box-shadow:0 0 18px rgba(0,242,210,.12);transition:background .2s,box-shadow .2s}
+.nav-cta:hover{background:rgba(0,242,210,.18);box-shadow:0 0 24px rgba(0,242,210,.32)}
+.nav-cta span{color:#57ffe5}
+
+@media(max-width:650px){
+  .footer-promo{display:flex;flex-direction:row;align-items:center;justify-content:stretch;padding:8px 14px}
+  .footer-promo-copy{display:none}
+  .footer-promo .button{width:100%;min-width:0;max-width:none;min-height:42px;padding:10px 14px;font-size:12px;gap:10px}
+  .footer-promo .footer-promo-arrow{font-size:22px}
+}

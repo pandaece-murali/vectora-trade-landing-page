@@ -795,6 +795,8 @@ body{padding-bottom:120px}
 .nav-cta span{color:#57ffe5}
 
 @media(max-width:650px){
+  main{padding-top:36px}
+  .announcement{position:fixed;top:0;left:0;right:0;z-index:1200;height:36px;min-height:36px}
   .footer-promo{display:flex;flex-direction:row;align-items:center;justify-content:stretch;padding:8px 14px}
   .footer-promo-copy{display:none}
   .footer-promo .button{width:100%;min-width:0;max-width:none;min-height:42px;padding:10px 14px;font-size:12px;gap:10px}

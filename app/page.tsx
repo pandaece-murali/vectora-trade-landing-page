@@ -406,9 +406,7 @@ export default function Home() {
               </div>
               <figcaption>{example.label}</figcaption>
             </figure>
-          ))}
-        </div>
-        <p className="trading-analysis-note">These screenshots are illustrative examples only, not typical or guaranteed results. Trading involves risk, including the possible loss of capital.</p>
+          ))}        </div>
       </section>
 
       <section className="benefit-section section-pad" id="why-attend">
